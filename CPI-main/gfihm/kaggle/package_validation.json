@@ -1,0 +1,11 @@
+{
+  "bundle": "H:\\gfihm\\kaggle\\cpi_kaggle.zip",
+  "bytes": 74891048,
+  "files": 44,
+  "notebook_cells": 9,
+  "python_cells_syntax": "PASS",
+  "zip_integrity": "PASS",
+  "kaggle_gpu_execution": "Not performed; requires the user Kaggle session",
+  "sha256": "34e6d3a62f8a997b685d7eb5f976d280f321bee614c0cbae0b58e108c12ad614",
+  "bundled_cpu_training_smoke": "PASS"
+}

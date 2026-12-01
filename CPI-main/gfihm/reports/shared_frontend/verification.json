@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Original hero/type/palette, Three.js and scientific viewer canvases load together; no duplicate IDs",
+    "Menu, filters, dialogs/history and dataset-to-workbench handoff work without substituting a pair",
+    "BioEmu navigation opens the actual export/import panel",
+    "Six desktop/mobile/landscape viewports fit; short-screen menu remains scrollable",
+    "Saved Davis pair shows score and 2ITY structure; combined report contains score and pose files",
+    "Reduced-motion loader/menu and keyboard Escape restore the workbench"
+  ],
+  "page_errors": [],
+  "companion_reports": [
+    "reports/cpi_browser_validation.json",
+    "reports/bioemu2_validation.json"
+  ],
+  "limitations": [
+    "Physical mobile devices, Safari and Firefox were not tested.",
+    "Hero motion was visually inspected; no frame-rate guarantee.",
+    "BioEmu GPU inference is not configured; its import tests use temporary synthetic fixtures."
+  ]
+}

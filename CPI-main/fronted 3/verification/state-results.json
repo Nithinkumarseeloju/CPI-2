@@ -1,0 +1,9 @@
+[
+  "Stale score response invalidated",
+  "Malformed score response handled",
+  "Successful structure loaded with test coordinates",
+  "Contact highlight and viewer toggles passed",
+  "Bound pose and pocket focus passed",
+  "Report enabled after a valid score",
+  "No uncaught runtime errors"
+]

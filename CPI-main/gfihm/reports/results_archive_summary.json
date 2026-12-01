@@ -1,0 +1,50 @@
+{
+  "files": 28,
+  "checkpoint_count": 3,
+  "source_code_files": [],
+  "safe_inspection": "Only text/JSON inspected; checkpoint pickle data was not loaded or executed.",
+  "runs": {
+    "davis": {
+      "input_smiles_columns": [
+        "smiles"
+      ],
+      "target_columns": [
+        "label"
+      ],
+      "sequence_length": 500,
+      "test_scores": {
+        "mse": [
+          0.7160971221118331
+        ]
+      }
+    },
+    "kiba": {
+      "input_smiles_columns": [
+        "smiles"
+      ],
+      "target_columns": [
+        "label"
+      ],
+      "sequence_length": 500,
+      "test_scores": {
+        "mse": [
+          0.5747166417977875
+        ]
+      }
+    },
+    "metz": {
+      "input_smiles_columns": [
+        "smiles"
+      ],
+      "target_columns": [
+        "label"
+      ],
+      "sequence_length": 500,
+      "test_scores": {
+        "mse": [
+          0.7619520375023995
+        ]
+      }
+    }
+  }
+}

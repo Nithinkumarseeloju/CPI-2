@@ -1,0 +1,37 @@
+[
+  {
+    "path": "H:\\gfihm\\davis.csv",
+    "bytes": 25580174,
+    "sha256": "17031d96290726293102c9a3f943cd86ac3418a7c4ecc3d707314f76292f6e96"
+  },
+  {
+    "path": "H:\\gfihm\\kiba.csv",
+    "bytes": 93601595,
+    "sha256": "34b986cbc2e4541a31505c1f522e05ad0bf9f720cfd09aa690e4365bd3079a90"
+  },
+  {
+    "path": "H:\\gfihm\\metz.csv",
+    "bytes": 28129419,
+    "sha256": "524b8a564fec1f09bd8d1748e0d159887303b567b25f82c7e03b2b32f6e27a05"
+  },
+  {
+    "path": "H:\\gfihm\\P-L.zip",
+    "bytes": 3777561437,
+    "sha256": "67e1297cabd2b333cc40ad747c30cfaa8b8d35c8ccbe78303de6166a777b6059"
+  },
+  {
+    "path": "H:\\gfihm\\P-L.tar.gz",
+    "bytes": 509390,
+    "sha256": "6b7a661354190a6f1458c479c2655ad64d0b791693cb5df607aceb8dbc52467b"
+  },
+  {
+    "path": "H:\\siddu\\results_to_copy.zip",
+    "bytes": 52215954,
+    "sha256": "7a79b4baef573bd813069d3d3bad950395a68c0e31fba8525b2fa2e4577e6010"
+  },
+  {
+    "path": "H:\\gfihm\\viewer\\vendor\\3Dmol-min.js",
+    "bytes": 579700,
+    "sha256": "67fad6e3da07ce150bdc21d7e5459b9a777dd883252115bdb750dfa9c654c3be"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  "Desktop direct route / passed",
+  "Desktop direct route /project passed",
+  "Desktop direct route /about passed",
+  "Menu, Home–About reverse transition and browser history passed",
+  "Example, dataset synchronization, score-only failure, retry, error details, report download and Assist passed with test fixtures",
+  "Mobile route / passed",
+  "Mobile route /project passed",
+  "Mobile route /about passed",
+  "Reduced motion navigation passed",
+  "No uncaught browser runtime errors"
+]

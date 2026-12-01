@@ -1,0 +1,54 @@
+{
+  "device": "CPU, 2 threads; torch 2.15.0+cpu",
+  "batch_size": 16,
+  "sequence_limit": 500,
+  "training_scope": "128 training and 32 validation examples per epoch; two measured epochs per dataset, including the Davis resume test. New model weights, original architecture.",
+  "estimate_method": "Scale observed mean train/validation seconds linearly by full split row counts. Includes no fixed startup, test evaluation or checkpoint I/O allowance. Allow roughly half to twice the estimate; not a full-run benchmark or GPU measurement.",
+  "datasets": {
+    "davis": {
+      "smoke_result": "PASS",
+      "training_seconds_128": 2.92361145000001,
+      "validation_seconds_32": 0.2791211000000544,
+      "estimated_epoch_minutes": 8.011743500800879,
+      "estimated_hours_30_epochs": 4.0058717504004395,
+      "estimated_hours_150_epochs": 20.0293587520022,
+      "rows": {
+        "train": 20071,
+        "val": 2553,
+        "test": 2602
+      },
+      "trained_checkpoint_inference": "PASS",
+      "smoke_score": 7.151346206665039
+    },
+    "kiba": {
+      "smoke_result": "PASS",
+      "training_seconds_128": 4.2304765999999745,
+      "validation_seconds_32": 0.3923470000000293,
+      "estimated_epoch_minutes": 54.01012445374987,
+      "estimated_hours_30_epochs": 27.005062226874934,
+      "estimated_hours_150_epochs": 135.02531113437465,
+      "rows": {
+        "train": 93688,
+        "val": 11758,
+        "test": 11923
+      },
+      "trained_checkpoint_inference": "PASS",
+      "smoke_score": 9.787866592407227
+    },
+    "metz": {
+      "smoke_result": "PASS",
+      "training_seconds_128": 5.130557099999976,
+      "validation_seconds_32": 0.3294363999999632,
+      "estimated_epoch_minutes": 19.452433846419115,
+      "estimated_hours_30_epochs": 9.726216923209556,
+      "estimated_hours_150_epochs": 48.63108461604779,
+      "rows": {
+        "train": 28223,
+        "val": 3487,
+        "test": 3549
+      },
+      "trained_checkpoint_inference": "PASS",
+      "smoke_score": 5.34615421295166
+    }
+  }
+}

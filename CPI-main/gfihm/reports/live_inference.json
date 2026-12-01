@@ -1,0 +1,38 @@
+{
+  "davis": {
+    "dataset": "davis",
+    "score": 5.0757951736450195,
+    "score_label": "Predicted Davis score (source scale; units unverified)",
+    "checkpoint": "models\\runs\\davis\\fold_0\\model_0\\model.pt",
+    "checkpoint_sha256": "e6e40cbe6008f448c83093430bfaf7e804b1db1a239a042911fd78f003967581",
+    "strict_weights_verified": true,
+    "sequence_tokens": 1340,
+    "sequence_limit": 500,
+    "sequence_handling": "Original training rule: UniRep tokens including start/stop, zero-pad then retain first 500 tokens.",
+    "truncated": true
+  },
+  "kiba": {
+    "dataset": "kiba",
+    "score": 10.340752601623535,
+    "score_label": "Predicted KIBA score",
+    "checkpoint": "models\\runs\\kiba\\fold_0\\model_0\\model.pt",
+    "checkpoint_sha256": "9be64428d57c2dbdf48a240d12414f4a1e7e18194ebe1c1360fb290a7470d69d",
+    "strict_weights_verified": true,
+    "sequence_tokens": 892,
+    "sequence_limit": 500,
+    "sequence_handling": "Original training rule: UniRep tokens including start/stop, zero-pad then retain first 500 tokens.",
+    "truncated": true
+  },
+  "metz": {
+    "dataset": "metz",
+    "score": 7.580147743225098,
+    "score_label": "Predicted Metz score (source scale; units unverified)",
+    "checkpoint": "models\\runs\\metz\\fold_0\\model_0\\model.pt",
+    "checkpoint_sha256": "3310e26f6887ae1cc146efa2d6ea5cda3d4f5aae92b885af17faa73bbbcbfa6e",
+    "strict_weights_verified": true,
+    "sequence_tokens": 501,
+    "sequence_limit": 500,
+    "sequence_handling": "Original training rule: UniRep tokens including start/stop, zero-pad then retain first 500 tokens.",
+    "truncated": true
+  }
+}

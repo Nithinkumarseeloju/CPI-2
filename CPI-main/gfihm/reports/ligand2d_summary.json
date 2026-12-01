@@ -1,0 +1,25 @@
+{
+  "unique_compounds": 2676,
+  "per_dataset": {
+    "davis": 68,
+    "kiba": 2061,
+    "metz": 1423
+  },
+  "node_feature_names": [
+    "atomic_number",
+    "formal_charge",
+    "gasteiger_charge",
+    "gasteiger_charge_known",
+    "aromatic",
+    "hybridization_rdkit_enum"
+  ],
+  "bond_features": [
+    "bond_order",
+    "aromatic",
+    "conjugated",
+    "in_ring"
+  ],
+  "partial_charge_unavailable_compound_ids": [],
+  "coordinates_available": false,
+  "usage": "Join each dataset split to its ligand_lookup.csv on canonical smiles. Graphs encode ligand chemistry only, not 3D positions or protein pockets."
+}

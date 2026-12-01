@@ -1,0 +1,18 @@
+[
+  {
+    "pdb_id": "3vjs",
+    "reason": "LIGAND_CHEMISTRY_INVALID_IN_SDF_AND_MOL2",
+    "sdf_parsed": false,
+    "sdf_diagnostic": "[14:25:24] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.\n[14:25:24] Explicit valence for atom # 0 B, 5, is greater than permitted",
+    "mol2_parsed": false,
+    "mol2_diagnostic": "[14:25:24] Explicit valence for atom # 0 B, 5, is greater than permitted"
+  },
+  {
+    "pdb_id": "3vjt",
+    "reason": "LIGAND_CHEMISTRY_INVALID_IN_SDF_AND_MOL2",
+    "sdf_parsed": false,
+    "sdf_diagnostic": "[14:25:24] sanitize [14:25:24] 3vjs_ligand: [14:25:24] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.\n[14:25:24] Explicit valence for atom # 0 B, 5, is greater than permitted",
+    "mol2_parsed": false,
+    "mol2_diagnostic": "[14:25:24] Explicit valence for atom # 0 B, 5, is greater than permitted"
+  }
+]

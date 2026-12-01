@@ -1,0 +1,41 @@
+{
+  "examples": {
+    "davis": {
+      "pair_id": "269fc35f78e85a36d61dbf6cf68801e2df9bbe1684a29850eeb1b9e10bafb534",
+      "pdb_id": "2ity",
+      "fresh_score": 8.692178726196289,
+      "truncated": true,
+      "final_coordinate_max_error": 0
+    },
+    "kiba": {
+      "pair_id": "46f5d71ba19783b556478462afb0bd7e361added207b02c249aa0ad8b1eed7ab",
+      "pdb_id": "1w0x",
+      "fresh_score": 12.290992736816406,
+      "truncated": false,
+      "final_coordinate_max_error": 0
+    },
+    "metz": {
+      "pair_id": "1eb96463125fdbe95c9c00abf5d8c4b4a7281cbede60023b7387c472bda549f6",
+      "pdb_id": "3d9v",
+      "fresh_score": 6.370845794677734,
+      "truncated": true,
+      "final_coordinate_max_error": 0
+    }
+  },
+  "checks": [
+    "All three datasets use their own checkpoint and preserve pair identity",
+    "Fresh score displayed separately from measured values",
+    "Exact matched complex displayed for each dataset",
+    "Ligand moves relative to fixed protein and fixed camera",
+    "Pause and scrub work",
+    "Final coordinates match stored ligand within 1e-4 A",
+    "Contact lines hidden during approach",
+    "PyMOL export coordinate identity",
+    "Late responses cannot replace a newly selected dataset",
+    "Invalid SMILES and protein letters produce simple errors and no stale pose",
+    "FASTA input works; unavailable structure does not show unrelated coordinates",
+    "Mobile layout fits viewport"
+  ],
+  "page_errors": [],
+  "result": "PASS"
+}

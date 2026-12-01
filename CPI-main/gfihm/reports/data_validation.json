@@ -1,0 +1,19 @@
+{
+  "result": "PASS",
+  "graphs_checked": 19035,
+  "directed_edges_checked": 59299988,
+  "errors": [],
+  "checks": [
+    "All emitted NPZ arrays readable with allow_pickle=False",
+    "Finite coordinates/features and correct shapes",
+    "All spatial edges in range and distances recomputed",
+    "Directed edges paired in both directions",
+    "Ligand bonds index ligand atoms only",
+    "Unknown protein partial charges masked",
+    "All labels independently recalculated from molar values",
+    "Training eligibility and complete disjoint PDB-ID splits",
+    "Zero exact observed protein chain overlap across PDBbind splits",
+    "All CSV row totals and pair identities/splits"
+  ],
+  "seconds": 481.7
+}

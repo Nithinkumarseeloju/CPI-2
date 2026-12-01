@@ -1,0 +1,90 @@
+{
+  "index_records": 19037,
+  "structure_complexes": 19037,
+  "processed": 19037,
+  "status_counts": {
+    "accepted": 17479,
+    "visualization_only": 1556,
+    "excluded": 2
+  },
+  "affinity_types": {
+    "Ki": 4961,
+    "Kd": 7043,
+    "IC50": 7033
+  },
+  "exclusions": {
+    "INDEX_FLAGS_INCOMPLETE_STRUCTURE": 548,
+    "INDEX_FLAGS_COVALENT_COMPLEX": 644,
+    "CENSORED_OR_UNPARSEABLE_AFFINITY": 270,
+    "SEVERE_PROTEIN_LIGAND_CLASH": 222,
+    "DISCONNECTED_LIGAND": 63,
+    "LIGAND_CHEMISTRY_INVALID_IN_SDF_AND_MOL2": 2
+  },
+  "warnings": {
+    "COFACTORS_OR_IONS_OMITTED_FROM_GRAPH": 8231,
+    "LIGAND_PARTIAL_CHARGE_UNAVAILABLE_MASKED": 101,
+    "SDF_INVALID_USED_MOL2": 1
+  },
+  "structure_ids_missing_index": [],
+  "index_ids_missing_structures": [],
+  "embedded_csv": {
+    "P-L/processed/test.csv": {
+      "rows": 39,
+      "columns": [
+        "smiles",
+        "sequence",
+        "label"
+      ],
+      "used_for_structure_labels": false,
+      "reason": "No PDB ID; authoritative index is used instead."
+    },
+    "P-L/processed/train.csv": {
+      "rows": 309,
+      "columns": [
+        "smiles",
+        "sequence",
+        "label"
+      ],
+      "used_for_structure_labels": false,
+      "reason": "No PDB ID; authoritative index is used instead."
+    },
+    "P-L/processed/val.csv": {
+      "rows": 39,
+      "columns": [
+        "smiles",
+        "sequence",
+        "label"
+      ],
+      "used_for_structure_labels": false,
+      "reason": "No PDB ID; authoritative index is used instead."
+    }
+  },
+  "splits": {
+    "counts": {
+      "train": 13983,
+      "val": 1748,
+      "test": 1748
+    },
+    "protein_groups": 7846,
+    "largest_protein_group": 205,
+    "overlap": {
+      "pdb_id": {
+        "train-val": 0,
+        "train-test": 0,
+        "val-test": 0
+      },
+      "canonical_smiles": {
+        "train-val": 342,
+        "train-test": 329,
+        "val-test": 112
+      },
+      "protein_chain_hashes": {
+        "train-val": 0,
+        "train-test": 0,
+        "val-test": 0
+      }
+    },
+    "policy": "Group any complexes sharing an exact observed protein chain sequence; seed 42 tie-break. Similar but nonidentical proteins and ligands can cross splits. Not a homology/scaffold-disjoint benchmark."
+  },
+  "seconds": 254.3
+}

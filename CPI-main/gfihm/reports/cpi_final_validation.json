@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "checks": [
+    "Real Vina result displayed as predicted, with the correct ligand and matching PyMOL export",
+    "Invalid input clears predicted pose and produces a readable error",
+    "Missing checkpoint produces an explicit file error without changing supplied weights",
+    "Duplicate submissions share a job; startup recovery completes an interrupted queued job",
+    "Injected docking preparation failure is saved with its error; existing experimental result remains usable"
+  ],
+  "browser_errors": [],
+  "pymol_rendering": "Not tested; matching coordinate files and export script checked."
+}

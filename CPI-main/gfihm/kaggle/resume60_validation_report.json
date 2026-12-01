@@ -1,0 +1,305 @@
+{
+  "status": "LOCAL_CHECKS_PASSED_WITH_KNOWN_LIMITATIONS",
+  "date": "2026-11-18",
+  "checkpoint_safety": {
+    "status": "PASS",
+    "test_count": 20,
+    "tests": [
+      {
+        "test": "Actual archives restore and all three checkpoint/data signatures pass",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "test": "Snapshot preserves full resume states and best model weights exactly",
+        "status": "PASS",
+        "detail": "All resume bytes and best-model tensors identical; CRC and metadata checked."
+      },
+      {
+        "test": "Generated recovery ZIP restores successfully",
+        "status": "PASS",
+        "detail": "Produced recovery ZIP restores into a new workspace and passes all signatures."
+      },
+      {
+        "test": "Rerunning setup preserves existing continuation files",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "test": "Nonempty unrelated workspace refused without overwriting",
+        "status": "PASS",
+        "detail": "ROOT already contains other files. Choose a new continuation folder; it will not be overwritten."
+      },
+      {
+        "test": "Missing resume state prevents accidental fresh training",
+        "status": "PASS",
+        "detail": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\S.Nithin kumar\\\\AppData\\\\Local\\\\Temp\\\\cpi-resume60-wl2i8zts\\\\resume-tests-dfmdcvps\\\\prepared\\\\training_runs\\\\davis\\\\fold_0\\\\model_0\\\\resume.pt'"
+      },
+      {
+        "test": "Changed training CSV is rejected by content hash",
+        "status": "PASS",
+        "detail": "davis: data, batch size, seed or architecture differs. Nothing has been trained."
+      },
+      {
+        "test": "ZIP traversal refused before extraction",
+        "status": "PASS",
+        "detail": "Unsafe ZIP path; the archive was not restored."
+      },
+      {
+        "test": "Checkpoint archives cannot write outside training_runs",
+        "status": "PASS",
+        "detail": "Checkpoint ZIP must contain only training_runs/ files."
+      },
+      {
+        "test": "Interrupted model.pt does not block recovery after setup",
+        "status": "PASS",
+        "detail": "Cached template permits recovery despite damaged model.pt."
+      },
+      {
+        "test": "Nonfinite latest model weights rejected",
+        "status": "PASS",
+        "detail": "davis: model contains invalid numbers. Restore a known good checkpoint."
+      },
+      {
+        "test": "Calibration-only checkpoint cannot be mistaken for completed 30 epochs",
+        "status": "PASS",
+        "detail": "davis: a complete checkpoint with at least 30 finished epochs is required."
+      },
+      {
+        "test": "Truncated or missing optional timing logs do not block continuation",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "test": "Existing baseline preserved and mismatched baseline refused",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "test": "Training command resumes saved state with intended settings",
+        "status": "PASS",
+        "detail": "Mock launch only: explicit --resume, total60, batch16, isolated output, GPU1."
+      },
+      {
+        "test": "Final backup error cannot hide original training failure",
+        "status": "PASS",
+        "detail": "original training error"
+      },
+      {
+        "test": "Original training package and checkpoint ZIP remain unchanged",
+        "status": "PASS",
+        "detail": {
+          "H:\\finaldemo\\gfihm\\kaggle\\cpi_kaggle.zip": "34e6d3a62f8a997b685d7eb5f976d280f321bee614c0cbae0b58e108c12ad614",
+          "H:\\finaldemo\\gfihm\\kaggle_downloads\\cpi_training_checkpoints.zip": "d9258f29a580e1985d187a411878dd511fca2e91d77aefe1df54a58e2d38b1d8"
+        }
+      },
+      {
+        "test": "Older restored state cannot overwrite any newer dataset recovery ZIP",
+        "status": "PASS",
+        "detail": "Existing recovery ZIP contains newer progress. Restore that ZIP or choose a new OUTPUT folder; it was not overwritten."
+      },
+      {
+        "test": "Validation parser ignores bad values and resets interrupted epochs",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "test": "Validation parser recovers 30 actual epochs and correct best epochs",
+        "status": "PASS",
+        "detail": null
+      }
+    ],
+    "work_directory": "C:\\Users\\S.Nithin kumar\\AppData\\Local\\Temp\\cpi-resume60-wl2i8zts\\resume-tests-dfmdcvps",
+    "helper_sha256": "50d87318fe50b9d979d528c8cfe35c7c0212b65047b75174f59892b16db94fe2",
+    "gpu_training_run": false
+  },
+  "model_training_resume": {
+    "root": "C:\\Users\\S.Nithin kumar\\AppData\\Local\\Temp\\cpi-resume60-wl2i8zts\\model-smoke-m82siowm",
+    "training_archive_sha256": "34e6d3a62f8a997b685d7eb5f976d280f321bee614c0cbae0b58e108c12ad614",
+    "full_training_run": false,
+    "stages": [
+      {
+        "target": 1,
+        "completed_epochs": 1,
+        "best_validation_mse": 2.435611904314359,
+        "best_epoch": 1,
+        "n_iter": 128,
+        "log": "C:\\Users\\S.Nithin kumar\\AppData\\Local\\Temp\\cpi-resume60-wl2i8zts\\model_smoke_epoch1.log"
+      },
+      {
+        "target": 2,
+        "completed_epochs": 2,
+        "best_validation_mse": 2.435611904314359,
+        "best_epoch": 1,
+        "n_iter": 256,
+        "log": "C:\\Users\\S.Nithin kumar\\AppData\\Local\\Temp\\cpi-resume60-wl2i8zts\\model_smoke_epoch2.log"
+      }
+    ],
+    "finite_prediction_files": [
+      "C:\\Users\\S.Nithin kumar\\AppData\\Local\\Temp\\cpi-resume60-wl2i8zts\\model-smoke-m82siowm\\training_runs\\davis_smoke\\test_preds.csv",
+      "C:\\Users\\S.Nithin kumar\\AppData\\Local\\Temp\\cpi-resume60-wl2i8zts\\model-smoke-m82siowm\\training_runs\\davis_smoke\\fold_0\\test_preds.csv"
+    ],
+    "result": "PASS"
+  },
+  "actual_checkpoint_inference": {
+    "davis": {
+      "result": "PASS",
+      "single_pair_score": 5.933935642242432,
+      "repeat_identical": true,
+      "three_pair_predictions": [
+        5.936890125274658,
+        5.22970724105835,
+        6.046062469482422
+      ],
+      "checkpoint_sha256": "00f1f5c7074cf88c66bacfc6781ee6ca6a9f7dfa7e6586df2ee5eeacf70f9d20"
+    },
+    "kiba": {
+      "result": "PASS",
+      "single_pair_score": 11.360872268676758,
+      "repeat_identical": true,
+      "three_pair_predictions": [
+        11.360872268676758,
+        11.237839698791504,
+        11.637566566467285
+      ],
+      "checkpoint_sha256": "29b802618d4c92f1bfac5d7ed6aab3c33fc865af63fd6c29b15dc9b13a85792e"
+    },
+    "metz": {
+      "result": "PASS",
+      "single_pair_score": 6.952509880065918,
+      "repeat_identical": true,
+      "three_pair_predictions": [
+        6.952509880065918,
+        7.607918739318848,
+        7.020818710327148
+      ],
+      "checkpoint_sha256": "0c9877df2c0d923f029b529fad5a11c138f9a8a0a1e2470639b0f16242249f26"
+    }
+  },
+  "notebook": {
+    "status": "PASS",
+    "code_cells_parsed": 7,
+    "unique_cell_ids": true,
+    "clean_execution_outputs": true,
+    "embedded_helper_matches_tested_source": true,
+    "gpu_full_run": false,
+    "nbformat_schema": "Not run: nbformat absent; JSON structure and all code-cell syntax checked"
+  },
+  "baseline": {
+    "davis": {
+      "completed_epochs": 30,
+      "best_validation_mse": 0.3290978256230321,
+      "best_epoch": 30,
+      "last_validation_mse": 0.329098,
+      "mean_epoch_minutes": 1.674255498633334,
+      "estimated_30_more_hours": 0.8371277493166671
+    },
+    "kiba": {
+      "completed_epochs": 30,
+      "best_validation_mse": 0.26967116335153063,
+      "best_epoch": 28,
+      "last_validation_mse": 0.277444,
+      "mean_epoch_minutes": 7.0040505110949915,
+      "estimated_30_more_hours": 3.5020252555474958
+    },
+    "metz": {
+      "completed_epochs": 30,
+      "best_validation_mse": 0.45860102917250817,
+      "best_epoch": 25,
+      "last_validation_mse": 0.460549,
+      "mean_epoch_minutes": 2.148140088019995,
+      "estimated_30_more_hours": 1.0740700440099975
+    }
+  },
+  "limitations": [
+    "No new 60-epoch training run performed.",
+    "No Kaggle GPU execution or dependency installation validated remotely.",
+    "CPU inference/smoke tests do not establish generalization or accuracy improvement.",
+    "Original learning-rate behavior retained; the original trainer does not step its scheduler.",
+    "Existing ESMFold download and inference failures are outside this score-training notebook.",
+    "The original model averages padded neighbor slots, so batch composition can slightly change a score. A verified Davis example changed from 5.933935642 to 5.936890125 when companion molecules changed padding. The site already uses deterministic single-pair inference. Keep the same training batch size and validation settings for continuation; changing aggregation requires a separate retraining and validation experiment."
+  ],
+  "batch_dependence": {
+    "davis": {
+      "single": {
+        "score": 5.933935642242432,
+        "max_num_bonds": 3
+      },
+      "duplicate": {
+        "score": 5.933935165405273,
+        "max_num_bonds": 3
+      },
+      "three_rows": {
+        "score": 5.936890125274658,
+        "max_num_bonds": 4
+      },
+      "with_row_2": {
+        "score": 5.933935165405273,
+        "max_num_bonds": 3
+      },
+      "with_row_3": {
+        "score": 5.936890125274658,
+        "max_num_bonds": 4
+      },
+      "reordered": {
+        "score": 5.936890125274658,
+        "max_num_bonds": 4
+      },
+      "repeated_three_rows_first": 5.936890125274658
+    },
+    "kiba": {
+      "single": {
+        "score": 11.360872268676758,
+        "max_num_bonds": 4
+      },
+      "duplicate": {
+        "score": 11.360872268676758,
+        "max_num_bonds": 4
+      },
+      "three_rows": {
+        "score": 11.360872268676758,
+        "max_num_bonds": 4
+      },
+      "with_row_2": {
+        "score": 11.360872268676758,
+        "max_num_bonds": 4
+      },
+      "with_row_3": {
+        "score": 11.360872268676758,
+        "max_num_bonds": 4
+      },
+      "reordered": {
+        "score": 11.360872268676758,
+        "max_num_bonds": 4
+      },
+      "repeated_three_rows_first": 11.360872268676758
+    },
+    "metz": {
+      "single": {
+        "score": 6.952509880065918,
+        "max_num_bonds": 3
+      },
+      "duplicate": {
+        "score": 6.952509880065918,
+        "max_num_bonds": 3
+      },
+      "three_rows": {
+        "score": 6.952509880065918,
+        "max_num_bonds": 3
+      },
+      "with_row_2": {
+        "score": 6.952509880065918,
+        "max_num_bonds": 3
+      },
+      "with_row_3": {
+        "score": 6.952509880065918,
+        "max_num_bonds": 3
+      },
+      "reordered": {
+        "score": 6.952509880065918,
+        "max_num_bonds": 3
+      },
+      "repeated_three_rows_first": 6.952509880065918
+    }
+  }
+}

@@ -1,0 +1,15 @@
+[
+  "Source anchor scrolled after route transition",
+  "Direct Source refresh works",
+  "Interrupted navigation settles on latest destination",
+  "Menu focus trap, Escape and restoration pass",
+  "Actual disconnected backend produces explicit error, no fake score",
+  {
+    "headlessDesktopFrameTiming": {
+      "medianFrameMs": 16.40000000000009,
+      "p95FrameMs": 16.700000000000273,
+      "samples": 119
+    }
+  },
+  "WebGL failure leaves inputs usable"
+]

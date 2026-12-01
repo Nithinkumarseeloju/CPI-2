@@ -1,0 +1,98 @@
+{
+  "davis": {
+    "original_test_rows": 1148,
+    "saved_prediction_rows": 1148,
+    "entire_smiles_order_matches": true,
+    "ordering_evidence": "Recovered original fold0_test.csv; verified every ordered compound against the saved prediction file. Protein comes from that same original row. Numerical checks additionally test this inferred ordering.",
+    "single_pair_samples": [
+      {
+        "test_row": 2,
+        "fresh": 5.135609149932861,
+        "saved": 5.134909629821777,
+        "absolute_error": 0.0006995201110839844
+      },
+      {
+        "test_row": 576,
+        "fresh": 5.2076096534729,
+        "saved": 5.206789493560791,
+        "absolute_error": 0.000820159912109375
+      },
+      {
+        "test_row": 1149,
+        "fresh": 5.20268440246582,
+        "saved": 5.201982021331787,
+        "absolute_error": 0.0007023811340332031
+      }
+    ],
+    "batch_samples": 148,
+    "batch_max_error": 0.00019216537475585938,
+    "numerically_reproduced": false,
+    "tolerance": 0.0001,
+    "batch_dependence": "Original mpn.py uses mean over padded neighbor slots. Single-pair predictions need not equal predictions with other molecules in a batch. Live API uses deterministic singleton batches.",
+    "checkpoint_sha256": "e6e40cbe6008f448c83093430bfaf7e804b1db1a239a042911fd78f003967581"
+  },
+  "kiba": {
+    "original_test_rows": 4423,
+    "saved_prediction_rows": 4423,
+    "entire_smiles_order_matches": true,
+    "ordering_evidence": "Recovered original fold0_test.csv; verified every ordered compound against the saved prediction file. Protein comes from that same original row. Numerical checks additionally test this inferred ordering.",
+    "single_pair_samples": [
+      {
+        "test_row": 2,
+        "fresh": 11.823464393615723,
+        "saved": 11.823348999023438,
+        "absolute_error": 0.00011539459228515625
+      },
+      {
+        "test_row": 2213,
+        "fresh": 11.475431442260742,
+        "saved": 11.475534439086914,
+        "absolute_error": 0.000102996826171875
+      },
+      {
+        "test_row": 4424,
+        "fresh": 11.499560356140137,
+        "saved": 11.49976921081543,
+        "absolute_error": 0.00020885467529296875
+      }
+    ],
+    "batch_samples": 123,
+    "batch_max_error": 0.0003337860107421875,
+    "numerically_reproduced": false,
+    "tolerance": 0.0001,
+    "batch_dependence": "Original mpn.py uses mean over padded neighbor slots. Single-pair predictions need not equal predictions with other molecules in a batch. Live API uses deterministic singleton batches.",
+    "checkpoint_sha256": "9be64428d57c2dbdf48a240d12414f4a1e7e18194ebe1c1360fb290a7470d69d"
+  },
+  "metz": {
+    "original_test_rows": 1290,
+    "saved_prediction_rows": 1290,
+    "entire_smiles_order_matches": true,
+    "ordering_evidence": "Recovered original fold0_test.csv; verified every ordered compound against the saved prediction file. Protein comes from that same original row. Numerical checks additionally test this inferred ordering.",
+    "single_pair_samples": [
+      {
+        "test_row": 2,
+        "fresh": 6.290525436401367,
+        "saved": 6.279821395874023,
+        "absolute_error": 0.01070404052734375
+      },
+      {
+        "test_row": 647,
+        "fresh": 5.551971435546875,
+        "saved": 5.551780700683594,
+        "absolute_error": 0.00019073486328125
+      },
+      {
+        "test_row": 1291,
+        "fresh": 6.293795108795166,
+        "saved": 6.292828559875488,
+        "absolute_error": 0.0009665489196777344
+      }
+    ],
+    "batch_samples": 140,
+    "batch_max_error": 0.0005893707275390625,
+    "numerically_reproduced": false,
+    "tolerance": 0.0001,
+    "batch_dependence": "Original mpn.py uses mean over padded neighbor slots. Single-pair predictions need not equal predictions with other molecules in a batch. Live API uses deterministic singleton batches.",
+    "checkpoint_sha256": "3310e26f6887ae1cc146efa2d6ea5cda3d4f5aae92b885af17faa73bbbcbfa6e"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "unique_2d_graphs_checked": 2676,
+  "assay_split_counts": {
+    "Kd/train": 5167,
+    "Ki/train": 3529,
+    "IC50/train": 5287,
+    "Kd/val": 645,
+    "Ki/val": 401,
+    "IC50/val": 702,
+    "Kd/test": 641,
+    "Ki/test": 545,
+    "IC50/test": 562
+  },
+  "checks": [
+    "Every 2D graph matches RDKit atom identities, formal charges and bond orders",
+    "All features finite; no invented coordinate arrays",
+    "Assay subsets contain exactly the base split records with the right assay type"
+  ]
+}

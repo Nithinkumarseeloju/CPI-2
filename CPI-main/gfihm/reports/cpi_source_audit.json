@@ -1,0 +1,86 @@
+{
+  "source_rows_verified": {
+    "davis": {
+      "rows": 30056,
+      "unique_pairs": 25772,
+      "flags": {
+        "unspecified_stereochemistry": 10608,
+        "duplicate_preserved": 2435,
+        "conflicting_scores_preserved": 2894
+      }
+    },
+    "kiba": {
+      "rows": 118254,
+      "unique_pairs": 117657,
+      "flags": {
+        "conflicting_scores_preserved": 700,
+        "unspecified_stereochemistry": 31289,
+        "duplicate_preserved": 218
+      }
+    },
+    "metz": {
+      "rows": 35259,
+      "unique_pairs": 35259,
+      "flags": {
+        "unspecified_stereochemistry": 2276
+      }
+    }
+  },
+  "matched_chains_verified": 50,
+  "nonpocket_chain_matches_removed": [
+    [
+      "1q3w",
+      "A"
+    ],
+    [
+      "1q5k",
+      "B"
+    ],
+    [
+      "2hyy",
+      "B"
+    ],
+    [
+      "2hyy",
+      "B"
+    ],
+    [
+      "2hyy",
+      "C"
+    ],
+    [
+      "2hyy",
+      "C"
+    ],
+    [
+      "2hyy",
+      "D"
+    ],
+    [
+      "2hyy",
+      "D"
+    ],
+    [
+      "2j50",
+      "B"
+    ],
+    [
+      "2uue",
+      "C"
+    ],
+    [
+      "2wev",
+      "C"
+    ],
+    [
+      "3ue4",
+      "B"
+    ],
+    [
+      "4fc0",
+      "B"
+    ]
+  ],
+  "policy": "Every original row and score string preserved. Conflicting measurements remain searchable. Training CSV filters are a separate view.",
+  "result": "PASS"
+}

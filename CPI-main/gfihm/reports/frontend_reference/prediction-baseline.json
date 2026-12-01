@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "result": {
+    "dataset": "davis",
+    "score": 5.049160957336426,
+    "outputName": "label"
+  }
+}

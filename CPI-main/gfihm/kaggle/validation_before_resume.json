@@ -1,0 +1,26 @@
+{
+  "davis": {
+    "completed_epochs": 30,
+    "best_validation_mse": 0.3290978256230321,
+    "best_epoch": 30,
+    "last_validation_mse": 0.329098,
+    "mean_epoch_minutes": 1.674255498633334,
+    "estimated_30_more_hours": 0.8371277493166671
+  },
+  "kiba": {
+    "completed_epochs": 30,
+    "best_validation_mse": 0.26967116335153063,
+    "best_epoch": 28,
+    "last_validation_mse": 0.277444,
+    "mean_epoch_minutes": 7.0040505110949915,
+    "estimated_30_more_hours": 3.5020252555474958
+  },
+  "metz": {
+    "completed_epochs": 30,
+    "best_validation_mse": 0.45860102917250817,
+    "best_epoch": 25,
+    "last_validation_mse": 0.460549,
+    "mean_epoch_minutes": 2.148140088019995,
+    "estimated_30_more_hours": 1.0740700440099975
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Export contains exact pair, runnable worker syntax, and GPU setup guide",
+    "Worker contract with mocked GPU APIs: pose then successive rollout, Angstrom/time conversion, complete output ZIP; no real inference",
+    "Aromatic, chiral and disconnected compounds retain supported connectivity",
+    "Import, repeat import, saved-result lookup, and exact coordinate roundtrip",
+    "Rejected wrong pair, NaN, unordered samples, changed protein, missing ligand bond, missing checks, unsafe ZIP, and damaged ZIP",
+    "Browser: 3D canvas, play/pause/scrub, failed-geometry label, reload, stale-input clearing, wrong-pair rejection, import, mobile layout; no page errors"
+  ],
+  "gpu_inference": "NOT RUN: remote Linux GPU not configured",
+  "fixture": "Synthetic fixtures were used only in temporary test storage; no model predictions fabricated or published"
+}

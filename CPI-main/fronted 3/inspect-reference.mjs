@@ -1,0 +1,25 @@
+import { chromium } from '@playwright/test';
+import fs from 'node:fs/promises';
+const browser=await chromium.launch({channel:'chrome',headless:true,args:['--enable-webgl','--ignore-gpu-blocklist']});
+const page=await browser.newPage({viewport:{width:1440,height:1000}});
+page.on('pageerror',e=>console.log('ERROR',e.message));
+await page.goto('https://unseen.co/',{waitUntil:'domcontentloaded',timeout:60000});
+await page.waitForTimeout(12000);
+console.log(await page.locator('body').innerText());
+await page.screenshot({path:'verification/reference-entry.png'});
+const entry=page.getByText('Enter without audio',{exact:true});
+if(await entry.count()) await entry.first().click({force:true});
+await page.waitForTimeout(10000);
+await page.screenshot({path:'verification/reference-home.png'});
+console.log(await page.locator('body').innerText());
+console.log(await page.locator('a,button').evaluateAll(es=>es.map(e=>({text:e.innerText,href:e.getAttribute('href'),class:e.className}))));
+await page.locator('header a[href="https://unseen.co/projects/"]').first().click().catch(()=>page.locator('a.nav-item[href="https://unseen.co/projects/"]').click());
+await page.waitForTimeout(6500); await page.screenshot({path:'verification/reference-project.png'});
+await page.locator('.js-menu-toggle').click(); await page.waitForTimeout(1500); await page.screenshot({path:'verification/reference-menu.png'});
+await page.locator('.menu__nav-item[href="https://unseen.co/world/"]').click();
+await page.waitForTimeout(9000); await page.screenshot({path:'verification/reference-about.png'});
+console.log('WORLD',await page.locator('body').innerText());
+await page.mouse.move(900,400);await page.mouse.down();await page.waitForTimeout(3000);await page.mouse.up();await page.screenshot({path:'verification/reference-about-interaction.png'});
+await fs.writeFile('verification/reference-dom.html',await page.content());
+await browser.close();
+

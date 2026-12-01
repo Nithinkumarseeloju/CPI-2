@@ -1,0 +1,12 @@
+{
+  "passed": [
+    "Login and registration with API fixtures",
+    "Invalid credentials and password visibility",
+    "Session refresh and logout",
+    "Private history gate, empty and unavailable states",
+    "Restore pair into Project",
+    "Menu links and desktop/mobile routes",
+    "No uncaught browser errors"
+  ],
+  "backendTests": "Not executed: Python interpreter unavailable"
+}

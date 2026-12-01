@@ -1,0 +1,25 @@
+{
+  "predictions": [
+    {
+      "dataset": "davis",
+      "score": 6.739,
+      "unit": "pKd"
+    },
+    {
+      "dataset": "kiba",
+      "score": 11.816,
+      "unit": "KIBA score"
+    },
+    {
+      "dataset": "metz",
+      "score": 6.562,
+      "unit": "pKi"
+    }
+  ],
+  "structure": "Experimental complex loaded from RCSB; ligand code matched.",
+  "accountPersistence": true,
+  "privateHistory": true,
+  "navigation": true,
+  "mobile": true,
+  "errors": []
+}

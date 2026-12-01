@@ -1,0 +1,21 @@
+{
+  "result": "PASS",
+  "rendered_atoms": {
+    "ligand": 33,
+    "pocket": 204,
+    "contacts": 15,
+    "canvas": 1
+  },
+  "checks": [
+    "WebGL canvas and loaded atom models",
+    "Pocket contacts visible",
+    "Slider moves ligand and hides bound contacts",
+    "Animation returns exactly to bound coordinates",
+    "Pocket surface",
+    "Full protein from source archive",
+    "Invalid PDB ID message",
+    "Switch complex",
+    "Mobile layout without horizontal overflow"
+  ],
+  "page_errors": []
+}

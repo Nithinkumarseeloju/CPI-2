@@ -1,0 +1,7 @@
+{
+  "result": "PASS",
+  "message": "Your score can still be calculated, but we do not have a verified 3D protein structure for this sequence. Docking needs that structure first. Choose a verified pair or add and validate a matching receptor; sequence-only prediction is not configured.",
+  "score_text": "Predicted Davis score (source scale; units unverified): 5.04902 (weights verified; historical batch difference up to 0.00019)",
+  "no_unrelated_pose": true,
+  "browser_errors": []
+}

@@ -1,0 +1,21 @@
+{
+  "result": "PASS",
+  "trained_model_routing": {
+    "davis": {
+      "checkpoint": "training_runs\\verification_models\\davis\\fold_0\\model_0\\model.pt",
+      "score": 7.151346206665039,
+      "result": "PASS"
+    },
+    "kiba": {
+      "checkpoint": "training_runs\\verification_models\\kiba\\fold_0\\model_0\\model.pt",
+      "score": 9.787866592407227,
+      "result": "PASS"
+    },
+    "metz": {
+      "checkpoint": "training_runs\\verification_models\\metz\\fold_0\\model_0\\model.pt",
+      "score": 5.34615421295166,
+      "result": "PASS"
+    }
+  },
+  "cache_check": "Switching back to supplied models excludes predictions from the training checkpoints from coverage."
+}

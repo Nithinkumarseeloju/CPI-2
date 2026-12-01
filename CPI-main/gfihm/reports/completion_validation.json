@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "checks": [
+    "Current database counts displayed for all three datasets; all 19035 processed PDB IDs browsable",
+    "Independent PDB browser loads the correct complex, contacts, checked motion and export without a CSV score",
+    "Excluded structures show a simple error and clear the previous pose",
+    "Editing inputs cancels a PDB viewer result and ignores late motion responses",
+    "Obsolete in-memory checkpoint digest forces strict reload and real inference",
+    "Missing receptor returns actionable unsupported status rather than a generic failure"
+  ],
+  "browser_errors": []
+}

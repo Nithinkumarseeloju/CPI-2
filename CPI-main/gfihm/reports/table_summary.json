@@ -1,0 +1,118 @@
+{
+  "datasets": {
+    "davis": {
+      "input_rows": 30056,
+      "accepted_unique_pairs": 25226,
+      "excluded_rows": 4830,
+      "duplicate_rows": 1936,
+      "conflicting_pairs": 546,
+      "unique_ligands": 68,
+      "unique_sequences": 379,
+      "label_min": 5.0,
+      "label_max": 10.61978876,
+      "splits": {
+        "test": 2602,
+        "train": 20071,
+        "val": 2553
+      },
+      "coordinates_available": false,
+      "label_handling": "Original numeric scores preserved. Source CSV does not specify units or transformations; do not combine scores across datasets.",
+      "split_policy": "SHA256 canonical isomeric SMILES + exact sequence; same pair always goes to the same split across all three datasets. Not cold-target or cold-ligand.",
+      "overlap": {
+        "pair_id": {
+          "train-val": 0,
+          "train-test": 0,
+          "val-test": 0
+        },
+        "smiles": {
+          "train-val": 68,
+          "train-test": 68,
+          "val-test": 68
+        },
+        "sequence": {
+          "train-val": 376,
+          "train-test": 378,
+          "val-test": 375
+        }
+      }
+    },
+    "kiba": {
+      "input_rows": 118254,
+      "accepted_unique_pairs": 117369,
+      "excluded_rows": 885,
+      "duplicate_rows": 185,
+      "conflicting_pairs": 288,
+      "unique_ligands": 2061,
+      "unique_sequences": 229,
+      "label_min": 0.0,
+      "label_max": 17.2001795,
+      "splits": {
+        "train": 93688,
+        "test": 11923,
+        "val": 11758
+      },
+      "coordinates_available": false,
+      "label_handling": "Original numeric scores preserved. Source CSV does not specify units or transformations; do not combine scores across datasets.",
+      "split_policy": "SHA256 canonical isomeric SMILES + exact sequence; same pair always goes to the same split across all three datasets. Not cold-target or cold-ligand.",
+      "overlap": {
+        "pair_id": {
+          "train-val": 0,
+          "train-test": 0,
+          "val-test": 0
+        },
+        "smiles": {
+          "train-val": 1843,
+          "train-test": 1845,
+          "val-test": 1678
+        },
+        "sequence": {
+          "train-val": 223,
+          "train-test": 224,
+          "val-test": 219
+        }
+      }
+    },
+    "metz": {
+      "input_rows": 35259,
+      "accepted_unique_pairs": 35259,
+      "excluded_rows": 0,
+      "duplicate_rows": 0,
+      "conflicting_pairs": 0,
+      "unique_ligands": 1423,
+      "unique_sequences": 170,
+      "label_min": 4.0,
+      "label_max": 11.1,
+      "splits": {
+        "train": 28223,
+        "val": 3487,
+        "test": 3549
+      },
+      "coordinates_available": false,
+      "label_handling": "Original numeric scores preserved. Source CSV does not specify units or transformations; do not combine scores across datasets.",
+      "split_policy": "SHA256 canonical isomeric SMILES + exact sequence; same pair always goes to the same split across all three datasets. Not cold-target or cold-ligand.",
+      "overlap": {
+        "pair_id": {
+          "train-val": 0,
+          "train-test": 0,
+          "val-test": 0
+        },
+        "smiles": {
+          "train-val": 1017,
+          "train-test": 1005,
+          "val-test": 827
+        },
+        "sequence": {
+          "train-val": 169,
+          "train-test": 168,
+          "val-test": 168
+        }
+      }
+    }
+  },
+  "cross_dataset_exact_pair_overlap": {
+    "davis-kiba": 1001,
+    "davis-metz": 406,
+    "kiba-metz": 19307
+  },
+  "cross_dataset_pair_split_conflicts": 0
+}

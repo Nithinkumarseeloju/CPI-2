@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "checks": [
+    "HTTP 200, loader completes, original Three.js canvas present",
+    "Menu navigation, all dataset filters, detail dialog, forward/back history and Escape work",
+    "No horizontal overflow at 320,390,768,1024,1440px and 844px landscape; formerly clipped menu links now scroll into view and navigate",
+    "CSV download and invalid protein validation work",
+    "Real KIBA and Metz model responses displayed through the original prediction endpoint; no request mocks",
+    "Reduced-motion navigation and WebGL-unavailable fallback work"
+  ],
+  "page_errors": [],
+  "actual_predictions": [
+    {
+      "dataset": "kiba",
+      "status": 200,
+      "response": {
+        "dataset": "kiba",
+        "score": 11.032852172851562,
+        "outputName": "label"
+      }
+    },
+    {
+      "dataset": "metz",
+      "status": 200,
+      "response": {
+        "dataset": "metz",
+        "score": 4.81397819519043,
+        "outputName": "label"
+      }
+    }
+  ],
+  "davis_baseline": {
+    "status": 200,
+    "result": {
+      "dataset": "davis",
+      "score": 5.049160957336426,
+      "outputName": "label"
+    }
+  },
+  "limitations": [
+    "Browser checks used desktop Chrome with viewport emulation, not physical iOS/Android devices.",
+    "Safari and Firefox were not tested.",
+    "No frame-rate benchmark or pixel-perfect animated-frame comparison was performed."
+  ],
+  "source_change": "Only src/style.css menu overflow and overscroll rules changed."
+}

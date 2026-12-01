@@ -1,0 +1,20 @@
+[
+  {
+    "dataset": "davis",
+    "score": "5.630 pKd",
+    "viewer": "Docked pose loaded. Distances describe the displayed coordinates.",
+    "counts": "27 ligand atoms · 25 pocket residues"
+  },
+  {
+    "dataset": "kiba",
+    "score": "11.893 KIBA score",
+    "viewer": "Docked pose loaded. Distances describe the displayed coordinates.",
+    "counts": "23 ligand atoms · 23 pocket residues"
+  },
+  {
+    "dataset": "metz",
+    "score": "6.725 pKi",
+    "viewer": "Docked pose loaded. Distances describe the displayed coordinates.",
+    "counts": "24 ligand atoms · 23 pocket residues"
+  }
+]

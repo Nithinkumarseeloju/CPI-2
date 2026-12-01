@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "coordinates": "Angstrom; original common crystal coordinate frame; heavy atoms only; ligand nodes first, pocket nodes second",
+  "pocket": "All atoms of amino acid residues having a heavy atom within 6 A of any ligand heavy atom",
+  "spatial_edges": "Directed neighbor edges <=4.5 A, no self edges; these are distance connections, not chemical bonds",
+  "edge_kind": {
+    "0": "ligand-ligand",
+    "1": "protein-protein",
+    "2": "protein-ligand"
+  },
+  "node_feature_names": [
+    "atomic_number",
+    "formal_charge",
+    "formal_charge_known",
+    "gasteiger_charge",
+    "gasteiger_charge_known",
+    "aromatic",
+    "aromatic_known",
+    "hybridization_rdkit_enum",
+    "hybridization_known",
+    "is_ligand"
+  ],
+  "ligand_bond_features": [
+    "bond_order",
+    "aromatic",
+    "conjugated",
+    "in_ring"
+  ],
+  "charges": "Ligand formal charges from sanitized RDKit; Gasteiger estimated with explicit H then heavy atom charges retained. Protein formal charge only when explicit in PDB; all protein partial charges unknown. Unknown values zero-filled with mask=0; never interpret as neutral.",
+  "protein_bonds": "No protein covalent topology or bond orders assigned; only spatial edges. Force-field preparation needed for MD.",
+  "affinity": "p_affinity = -log10(value in mol/L); Kd, Ki and IC50 remain distinct types. Bound operators reverse on log conversion. Only exact values enter ordinary regression splits.",
+  "versions": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "rdkit": "2026.09.2",
+    "numpy": "2.5.4"
+  },
+  "model_compatibility": "Generic NPZ 3D graph schema. The recovered CPI checkpoints consume 2D ligand features and protein sequences, not these XYZ graphs."
+}

@@ -1,0 +1,26 @@
+import {chromium,expect} from '@playwright/test'
+import fs from 'node:fs/promises'
+import crypto from 'node:crypto'
+const browser=await chromium.launch({channel:'chrome',headless:true,args:['--enable-webgl','--ignore-gpu-blocklist']})
+const context=await browser.newContext({viewport:{width:1440,height:1000},acceptDownloads:true})
+const page=await context.newPage(),errors=[],results={predictions:[]};page.on('pageerror',e=>errors.push(e.message))
+try{
+ await page.goto('http://127.0.0.1:5175/',{waitUntil:'networkidle'});await expect(page.locator('.hero-copy')).toBeVisible();await expect(page.locator('#loader')).toHaveCount(0);await expect(page.locator('header nav a')).toHaveText(['Home','Project','About']);await page.screenshot({path:'verification/live-home.png'})
+ await page.locator('#menu-toggle').click();await expect(page.locator('#menu')).toBeVisible();const menu=await page.locator('#menu').boundingBox();if(menu.width>800)throw Error('Menu wider than half viewport');await page.keyboard.press('Escape')
+ await page.locator('header a[href="/project"]').click();await expect(page.locator('#example')).toBeAttached();await page.locator('#example').click()
+ for(const dataset of ['davis','kiba','metz']){
+  await page.locator('[data-dataset="'+dataset+'"]').click()
+  const response=page.waitForResponse(r=>r.url().endsWith('/api/predict')&&r.request().method()==='POST',{timeout:180000});await page.locator('#predict').click();const r=await response;const data=await r.json();if(r.status()!==200||data.dataset!==dataset||!Number.isFinite(data.score))throw Error(JSON.stringify(data));await expect(page.locator('#score')).toContainText(data.score.toFixed(3));results.predictions.push({dataset,score:data.score,unit:data.score_label});await expect(page.locator('#report')).toBeEnabled();const downloaded=page.waitForEvent('download');await page.locator('#report').click();const download=await downloaded;await download.saveAs(`verification/live-${dataset}.pdf`);const pdf=await fs.readFile(`verification/live-${dataset}.pdf`);if(pdf.subarray(0,5).toString()!=='%PDF-')throw Error('Invalid PDF');console.log('VERIFIED',dataset,data.score,data.score_label)
+ }
+ await page.waitForTimeout(5000);results.structure=await page.locator('#viewer-status').innerText();await page.screenshot({path:'verification/live-project.png',fullPage:true})
+ // Invalid chemistry must surface the actual backend error without clearing input.
+ await page.locator('#smiles').fill('this-is-not-a-smiles');await page.locator('#predict').click();await expect(page.locator('#score-details')).toContainText('not a valid SMILES',{timeout:30000});await expect(page.locator('#smiles')).toHaveValue('this-is-not-a-smiles')
+ await page.goto('http://127.0.0.1:5175/about');await expect(page.locator('.chapter')).toHaveCount(7);await expect(page.locator('#how-to')).toContainText('Select Davis');await page.screenshot({path:'verification/live-about.png',fullPage:true})
+ await page.goto('http://127.0.0.1:5175/login');await page.locator('#account-mode').click();const email=`verify-${Date.now()}@example.test`,password=crypto.randomBytes(20).toString('hex');await page.locator('#login-email').fill(email);await page.locator('#login-password').fill(password);await page.locator('#login-submit').click();await expect(page).toHaveURL(/project/,{timeout:15000});await page.locator('#example').click();await page.locator('#predict').click();await expect(page.locator('#score')).toContainText('pKd',{timeout:180000})
+ await page.goto('http://127.0.0.1:5175/notepad');await expect(page.locator('.history-entry')).toHaveCount(1);const historyPdf=page.waitForEvent('download');await page.getByRole('button',{name:'Download PDF'}).click();await (await historyPdf).saveAs('verification/live-notepad.pdf')
+ await page.goto('http://127.0.0.1:5175/login');await page.locator('#logout').click();await page.locator('#login-email').fill(email);await page.locator('#login-password').fill(password);await page.locator('#login-submit').click();await expect(page).toHaveURL(/project/);await page.goto('http://127.0.0.1:5175/notepad');await expect(page.locator('.history-entry')).toHaveCount(1);results.accountPersistence=true
+ const guest=await browser.newContext();const response=await guest.request.get('http://127.0.0.1:5175/api/history');if(response.status()!==401)throw Error('Private history exposed');await guest.close();results.privateHistory=true
+ await page.setViewportSize({width:390,height:844});await page.goto('http://127.0.0.1:5175/project');await page.screenshot({path:'verification/live-mobile.png',fullPage:true});if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1))throw Error('Mobile overflow')
+ await page.emulateMedia({reducedMotion:'reduce'});await page.goto('http://127.0.0.1:5175/about');await page.locator('footer a[href="/"]').click();await expect(page.locator('.hero-copy')).toBeVisible();await page.goBack();await expect(page.locator('.chapter')).toHaveCount(7);results.navigation=true;results.mobile=true;results.errors=errors;if(errors.length)throw Error(errors.join('\n'))
+ console.log(JSON.stringify(results,null,2))
+}finally{await fs.writeFile('verification/live-results.json',JSON.stringify({...results,errors},null,2));await browser.close()}

@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "checks": [
+    "Auto-loaded real Davis result",
+    "Full protein ribbon remains enabled",
+    "Water/cofactor visibility toggle",
+    "Contact residue click highlights matching atoms",
+    "Protein visibility toggle",
+    "Preprocessing report displayed"
+  ],
+  "browser_errors": []
+}

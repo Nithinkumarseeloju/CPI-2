@@ -1,0 +1,24 @@
+{
+  "home": {
+    "overflow": 0,
+    "fps": 144,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2050 (0x000025ED) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "experimental": {
+    "score": "6.739 pKd",
+    "counts": "29 ligand atoms · 20 pocket residues",
+    "contacts": 15,
+    "assigned": 0,
+    "ms": 4388
+  },
+  "dock": {
+    "score": "6.739 pKd",
+    "counts": "29 ligand atoms · 22 pocket residues",
+    "contacts": 12,
+    "assigned": 7,
+    "ms": 47565
+  },
+  "unmatched": "3D pose unavailable · No experimental complex matches this compound and sequence. Select the docking route to compute a pose.",
+  "passed": true,
+  "errors": []
+}

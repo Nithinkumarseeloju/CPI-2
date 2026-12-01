@@ -1,0 +1,64 @@
+{
+  "datasets": {
+    "davis": {
+      "source_rows": 30056,
+      "valid_pairs": 25772,
+      "verified_experimental_pairs": 15,
+      "no_verified_experimental_match": 25757,
+      "pose_ready_pairs": 15,
+      "animation_ready_pairs": 2,
+      "fresh_score_pairs": 17,
+      "structure_job_pairs_by_status": {
+        "completed": 15
+      },
+      "score_not_precomputed": 25757,
+      "active_checkpoint_key": "e6e40cbe6008f448c83093430bfaf7e804b1db1a239a042911fd78f003967581:singleton-v2",
+      "score_model_available": true,
+      "fresh_score_source_pairs": 15
+    },
+    "kiba": {
+      "source_rows": 118254,
+      "valid_pairs": 117657,
+      "verified_experimental_pairs": 22,
+      "no_verified_experimental_match": 117635,
+      "pose_ready_pairs": 22,
+      "animation_ready_pairs": 10,
+      "fresh_score_pairs": 22,
+      "structure_job_pairs_by_status": {
+        "completed": 22,
+        "unsupported": 1
+      },
+      "score_not_precomputed": 117635,
+      "active_checkpoint_key": "9be64428d57c2dbdf48a240d12414f4a1e7e18194ebe1c1360fb290a7470d69d:singleton-v2",
+      "score_model_available": true,
+      "fresh_score_source_pairs": 22
+    },
+    "metz": {
+      "source_rows": 35259,
+      "valid_pairs": 35259,
+      "verified_experimental_pairs": 17,
+      "no_verified_experimental_match": 35242,
+      "pose_ready_pairs": 17,
+      "animation_ready_pairs": 9,
+      "fresh_score_pairs": 17,
+      "structure_job_pairs_by_status": {
+        "completed": 17
+      },
+      "score_not_precomputed": 35242,
+      "active_checkpoint_key": "3310e26f6887ae1cc146efa2d6ea5cda3d4f5aae92b885af17faa73bbbcbfa6e:singleton-v2",
+      "score_model_available": true,
+      "fresh_score_source_pairs": 17
+    }
+  },
+  "inference_timing": {
+    "samples": 54,
+    "mean_seconds": 0.03772700274432147,
+    "scope": "Matched examples; includes model startup on first call and cached examples. Not a full-batch cost estimate."
+  },
+  "routes": {
+    "experimental": "Tested exact ligand plus contacting chain/domain matches",
+    "docking": "Tested Vina 1.2.7 with Meeko; known-pocket route; strict receptor preparation can reject unsupported systems",
+    "complex_prediction": "Not installed or tested. Current Torch build is CPU-only; laptop GPU has 4 GB VRAM; no Boltz weights provisioned.",
+    "molecular_dynamics": "Not run; illustrative transforms only"
+  }
+}

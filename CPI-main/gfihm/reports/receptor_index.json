@@ -1,0 +1,10 @@
+{
+  "eligible_structures": 17479,
+  "scanned_structures": 17479,
+  "contacting_chains": 21077,
+  "unique_chain_sequences": 10287,
+  "reused_structures": 6500,
+  "errors": [],
+  "seconds": 130.69045758247375,
+  "matching": "Exact contacting chain/domain sequence; Biopython verifies candidates before docking. Independent of compound identity; no sequence similarity approximation."
+}

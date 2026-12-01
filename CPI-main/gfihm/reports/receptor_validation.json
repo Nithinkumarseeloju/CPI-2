@@ -1,0 +1,36 @@
+{
+  "result": "PASS",
+  "scanned_structures": 17479,
+  "protein_only_example": {
+    "pdb_id": "2ity",
+    "chain": "A",
+    "query_start": 1,
+    "query_end": 323,
+    "identity": 1.0,
+    "query_coverage": 1.0,
+    "chain_coverage": 1.0,
+    "method": "Protein-only lookup: exact contacting chain/domain, independently verified with Biopython; reference ligand defines known docking pocket"
+  },
+  "reported_query": {
+    "pair_id": "ecac5d3b84dbd959044d85af7595ae718126117ab9aaf6edbcbb1365e9f72724",
+    "sequence_length": 62,
+    "exact_receptor": null
+  },
+  "homology_query": {
+    "pair_id": "836fc3a3aaf51618a2aa2869157d98a1bccb2394b0e06dc9f58e0d661309c44b",
+    "sequence_length": 422,
+    "template": {
+      "pdb_id": "4g17",
+      "chain": "A",
+      "identity": 0.9302325581395349,
+      "query_coverage": 0.7132701421800948,
+      "chain_coverage": 0.9966887417218543,
+      "query_start": 35,
+      "query_end": 337,
+      "pocket_identity": 1.0,
+      "pocket_residues": 24,
+      "method": "PDBbind experimental homolog template; local BLOSUM62 alignment with >=90% identity, >=60% query coverage and >=95% chain coverage; all contacting pocket residues match the query sequence"
+    }
+  },
+  "scope": "Exact matches remain separate from homolog templates. Homologs require a high-identity, high-coverage alignment and fully sequence-identical contacting pocket."
+}

@@ -1,0 +1,21 @@
+{
+  "datasets": {
+    "davis": {
+      "source_rows": 30056,
+      "valid_pairs": 25772,
+      "pose_matched_pairs": 15
+    },
+    "kiba": {
+      "source_rows": 118254,
+      "valid_pairs": 117657,
+      "pose_matched_pairs": 23
+    },
+    "metz": {
+      "source_rows": 35259,
+      "valid_pairs": 35259,
+      "pose_matched_pairs": 17
+    }
+  },
+  "matching_seconds": 28.234866619110107,
+  "policy": "Conservative exact chain/domain matches only. Unmatched does not mean no complex exists."
+}

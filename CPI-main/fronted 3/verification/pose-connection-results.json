@@ -1,0 +1,472 @@
+{
+  "example": {
+    "sequence": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+    "smiles": "C#Cc1cccc(Nc2ncnc3cc(OCCOC)c(OCCOC)cc23)c1"
+  },
+  "errors": [],
+  "home": {
+    "overflow": 0,
+    "canvas": 1
+  },
+  "capabilities": {
+    "checks": {
+      "vina": true,
+      "meeko": true,
+      "openbabel": true,
+      "plip": true,
+      "folding_python": false,
+      "p2rank": false,
+      "java": true
+    },
+    "missing": [
+      "ESMFold Python environment missing: C:\\Users\\kotav\\AppData\\Local\\cpi-fold-gpu\\Scripts\\python.exe. Set CPI_STRUCTURE_PYTHON.",
+      "P2Rank missing: C:\\Users\\kotav\\AppData\\Local\\cpi-fold-gpu\\p2rank_2.5.1\\bin\\p2rank.jar. Set CPI_P2RANK_HOME."
+    ],
+    "docking_available": true,
+    "folding_environment_available": false,
+    "detail": "Folding additionally requires usable ESMFold weights and sufficient memory; each job reports its actual outcome."
+  },
+  "success": {
+    "score": "6.739 pKd",
+    "category": "Moderate Binder",
+    "counts": "29 ligand atoms · 22 pocket residues",
+    "contacts": 7,
+    "job": {
+      "id": "203458a4a64f30f4b4555d5fceb56293a05034b68ac51a4b36f6ef6023b4e2c2",
+      "pair_id": "203458a4a64f30f4b4555d5fceb56293a05034b68ac51a4b36f6ef6023b4e2c2",
+      "status": "completed",
+      "result": {
+        "pose_available": true,
+        "docking": {
+          "source": "AutoDock Vina 1.2.7 + Meeko",
+          "protein_source": "RCSB PDB 1m17",
+          "pocket_source": "Experimental ligand coordinates",
+          "selected_pocket_rank": 1,
+          "selected_pocket_probability": null,
+          "selected_pocket_p2rank_score": null,
+          "selected_rank": 1,
+          "selected_vina_score_kcal_mol": -7.128,
+          "pocket_candidates": [
+            {
+              "rank": 1,
+              "p2rank_score": null,
+              "p2rank_probability": null,
+              "vina_score_kcal_mol": -7.128,
+              "status": "docked",
+              "selected_pose_rank": 1,
+              "pose_checks": [
+                {
+                  "rank": 1,
+                  "canonical_connectivity_and_stereo_match": true,
+                  "minimum_protein_distance": 2.853846702259952,
+                  "accepted": true
+                }
+              ],
+              "overall_rank": 1
+            }
+          ],
+          "ranked_pose_checks": [
+            {
+              "rank": 1,
+              "canonical_connectivity_and_stereo_match": true,
+              "minimum_protein_distance": 2.853846702259952,
+              "accepted": true
+            }
+          ],
+          "box_center": [
+            22.013689655172417,
+            0.2528275862068965,
+            52.79403448275863
+          ],
+          "box_size": [
+            26.231485908643013,
+            24.12738310093145,
+            22
+          ],
+          "preparation": "Single contacting chain; blank/A alternate locations; strict Meeko templates; solvent and cofactors excluded.",
+          "preparation_warnings": [],
+          "conformer_seed": 42,
+          "vina_seed": 42,
+          "exhaustiveness": 8,
+          "cpu": 2,
+          "seconds": 48.58341097831726,
+          "confidence": "Experimental receptor coordinates; binding pose and contacts are computational predictions.",
+          "experimental_site": {
+            "chain": "A",
+            "ligand_instance": "AQ4 A 999",
+            "pdb_id": "1m17",
+            "lookup_level": "exact_complex"
+          },
+          "rejected_templates": [],
+          "receptor_cache_hit": false,
+          "seconds_before_vina": 22.108693400000448,
+          "receptor_prep_seconds": 17.26216260000001,
+          "docking_seconds": 49.4174981999995,
+          "receptor_source": "experimental",
+          "pdb_id": "1m17"
+        },
+        "route": "RCSB PDB 1m17",
+        "directory": "run-9mgpjz5b",
+        "artifact_base": "/api/jobs/203458a4a64f30f4b4555d5fceb56293a05034b68ac51a4b36f6ef6023b4e2c2/files",
+        "contacts": [
+          {
+            "type": "hydrophobic contact",
+            "residue": "A:PHE699",
+            "chain": "A",
+            "residue_number": 699,
+            "distance": 3.69,
+            "ligand_position": [
+              29.911,
+              7.094,
+              47.182
+            ],
+            "protein_position": [
+              29.338,
+              4.667,
+              44.456
+            ],
+            "details": {
+              "RESNR": 699,
+              "RESTYPE": "PHE",
+              "RESCHAIN": "A",
+              "RESNR_LIG": 9999,
+              "RESTYPE_LIG": "QF9",
+              "RESCHAIN_LIG": "Z",
+              "DIST": "3.69",
+              "LIGCARBONIDX": 2498,
+              "PROTCARBONIDX": 209,
+              "LIGCOO": [
+                29.911,
+                7.094,
+                47.182
+              ],
+              "PROTCOO": [
+                29.338,
+                4.667,
+                44.456
+              ]
+            }
+          },
+          {
+            "type": "hydrophobic contact",
+            "residue": "A:PHE699",
+            "chain": "A",
+            "residue_number": 699,
+            "distance": 3.76,
+            "ligand_position": [
+              28.904,
+              6.649,
+              47.662
+            ],
+            "protein_position": [
+              28.004,
+              4.176,
+              44.973
+            ],
+            "details": {
+              "RESNR": 699,
+              "RESTYPE": "PHE",
+              "RESCHAIN": "A",
+              "RESNR_LIG": 9999,
+              "RESTYPE_LIG": "QF9",
+              "RESCHAIN_LIG": "Z",
+              "DIST": "3.76",
+              "LIGCARBONIDX": 2499,
+              "PROTCARBONIDX": 210,
+              "LIGCOO": [
+                28.904,
+                6.649,
+                47.662
+              ],
+              "PROTCOO": [
+                28.004,
+                4.176,
+                44.973
+              ]
+            }
+          },
+          {
+            "type": "hydrophobic contact",
+            "residue": "A:LEU820",
+            "chain": "A",
+            "residue_number": 820,
+            "distance": 3.31,
+            "ligand_position": [
+              23.823,
+              1.244,
+              53.447
+            ],
+            "protein_position": [
+              23.654,
+              1.948,
+              56.676
+            ],
+            "details": {
+              "RESNR": 820,
+              "RESTYPE": "LEU",
+              "RESCHAIN": "A",
+              "RESNR_LIG": 9999,
+              "RESTYPE_LIG": "QF9",
+              "RESCHAIN_LIG": "Z",
+              "DIST": "3.31",
+              "LIGCARBONIDX": 2511,
+              "PROTCARBONIDX": 1175,
+              "LIGCOO": [
+                23.823,
+                1.244,
+                53.447
+              ],
+              "PROTCOO": [
+                23.654,
+                1.948,
+                56.676
+              ]
+            }
+          },
+          {
+            "type": "hydrophobic contact",
+            "residue": "A:VAL702",
+            "chain": "A",
+            "residue_number": 702,
+            "distance": 3.48,
+            "ligand_position": [
+              23.872,
+              2.041,
+              50.796
+            ],
+            "protein_position": [
+              25.304,
+              -0.149,
+              48.505
+            ],
+            "details": {
+              "RESNR": 702,
+              "RESTYPE": "VAL",
+              "RESCHAIN": "A",
+              "RESNR_LIG": 9999,
+              "RESTYPE_LIG": "QF9",
+              "RESCHAIN_LIG": "Z",
+              "DIST": "3.48",
+              "LIGCARBONIDX": 2524,
+              "PROTCARBONIDX": 233,
+              "LIGCOO": [
+                23.872,
+                2.041,
+                50.796
+              ],
+              "PROTCOO": [
+                25.304,
+                -0.149,
+                48.505
+              ]
+            }
+          },
+          {
+            "type": "hydrogen bond",
+            "residue": "A:THR830",
+            "chain": "A",
+            "residue_number": 830,
+            "distance": 3.82,
+            "ligand_position": [
+              26.123,
+              1.6,
+              53.668
+            ],
+            "protein_position": [
+              27.557,
+              3.072,
+              56.887
+            ],
+            "details": {
+              "RESNR": 830,
+              "RESTYPE": "THR",
+              "RESCHAIN": "A",
+              "RESNR_LIG": 9999,
+              "RESTYPE_LIG": "QF9",
+              "RESCHAIN_LIG": "Z",
+              "SIDECHAIN": true,
+              "DIST_H-A": "3.06",
+              "DIST_D-A": "3.82",
+              "DON_ANGLE": "136.40",
+              "PROTISDON": true,
+              "DONORIDX": 1255,
+              "DONORTYPE": "O3",
+              "ACCEPTORIDX": 2509,
+              "ACCEPTORTYPE": "Nar",
+              "LIGCOO": [
+                26.123,
+                1.6,
+                53.668
+              ],
+              "PROTCOO": [
+                27.557,
+                3.072,
+                56.887
+              ]
+            }
+          },
+          {
+            "type": "hydrogen bond",
+            "residue": "A:MET769",
+            "chain": "A",
+            "residue_number": 769,
+            "distance": 2.85,
+            "ligand_position": [
+              21.902,
+              -2.086,
+              55.189
+            ],
+            "protein_position": [
+              20.898,
+              -2.866,
+              57.744
+            ],
+            "details": {
+              "RESNR": 769,
+              "RESTYPE": "MET",
+              "RESCHAIN": "A",
+              "RESNR_LIG": 9999,
+              "RESTYPE_LIG": "QF9",
+              "RESCHAIN_LIG": "Z",
+              "SIDECHAIN": false,
+              "DIST_H-A": "1.87",
+              "DIST_D-A": "2.85",
+              "DON_ANGLE": "174.66",
+              "PROTISDON": true,
+              "DONORIDX": 747,
+              "DONORTYPE": "Nam",
+              "ACCEPTORIDX": 2516,
+              "ACCEPTORTYPE": "O3",
+              "LIGCOO": [
+                21.902,
+                -2.086,
+                55.189
+              ],
+              "PROTCOO": [
+                20.898,
+                -2.866,
+                57.744
+              ]
+            }
+          },
+          {
+            "type": "pi stacking",
+            "residue": "A:PHE699",
+            "chain": "A",
+            "residue_number": 699,
+            "distance": 3.84,
+            "ligand_position": [
+              26.53583333333333,
+              5.590166666666668,
+              48.784166666666664
+            ],
+            "protein_position": [
+              26.7625,
+              3.7161666666666666,
+              45.43783333333334
+            ],
+            "details": {
+              "RESNR": 699,
+              "RESTYPE": "PHE",
+              "RESCHAIN": "A",
+              "RESNR_LIG": 9999,
+              "RESTYPE_LIG": "QF9",
+              "RESCHAIN_LIG": "Z",
+              "PROT_IDX_LIST": "210,211,212,213,214,215",
+              "CENTDIST": "3.84",
+              "ANGLE": "3.27",
+              "OFFSET": "1.23",
+              "TYPE": "P",
+              "LIG_IDX_LIST": "2500,2501,2502,2503,2504,2526",
+              "LIGCOO": [
+                26.53583333333333,
+                5.590166666666668,
+                48.784166666666664
+              ],
+              "PROTCOO": [
+                26.7625,
+                3.7161666666666666,
+                45.43783333333334
+              ]
+            }
+          }
+        ],
+        "warnings": [],
+        "timings": [
+          {
+            "stage": "input_validation",
+            "seconds": 0.009,
+            "failed": false
+          },
+          {
+            "stage": "structure_lookup",
+            "seconds": 4.541,
+            "failed": false
+          },
+          {
+            "stage": "experimental_site",
+            "seconds": 0.277,
+            "failed": false
+          },
+          {
+            "stage": "receptor_preparation",
+            "seconds": 17.231,
+            "failed": false
+          },
+          {
+            "stage": "ligand_preparation",
+            "seconds": 0.154,
+            "failed": false
+          },
+          {
+            "stage": "vina",
+            "seconds": 43.46,
+            "failed": false
+          },
+          {
+            "stage": "pose_export",
+            "seconds": 4.732,
+            "failed": false
+          },
+          {
+            "stage": "pose_validation",
+            "seconds": 0.144,
+            "failed": false
+          },
+          {
+            "stage": "pose_generation",
+            "seconds": 49.417,
+            "failed": false
+          },
+          {
+            "stage": "contacts",
+            "seconds": 2.683,
+            "failed": false
+          },
+          {
+            "stage": "motion",
+            "seconds": 0.046,
+            "failed": false
+          }
+        ]
+      },
+      "error": null
+    },
+    "artifactBytes": {
+      "protein.pdb": 204764,
+      "pocket.pdb": 12715,
+      "ligand.sdf": 2584,
+      "metadata.json": 30552
+    }
+  },
+  "unsupported": {
+    "score": "5.169 pKd",
+    "reason": "3D pose unavailable · folding · 3D job failed at folding. Check fold.log or use a verified experimental protein structure. RuntimeError: The local CUDA folding environment is missing. Check CPI_STRUCTURE_PYTHON or restore the cpi-fold-gpu environment.",
+    "technical": "{\n  \"id\": \"875f75c30e00834df3b34abc5bc844c95ae321c0d3e70dafee2b091680a735fd\",\n  \"status\": \"failed\",\n  \"stage\": \"folding\",\n  \"detail\": \"3D job failed at folding. Check fold.log or use a verified experimental protein structure. RuntimeError: The local CUDA folding environment is missing. Check CPI_STRUCTURE_PYTHON or restore the cpi-fold-gpu environment.\",\n  \"traceback\": \"Traceback (most recent call last):\\n  File \\\"V:\\\\Perciver cpi\\\\CPI-main\\\\CPI-main\\\\perceiver-cpi-main\\\\docking/scripts\\\\local_service.py\\\", line 55, in execute\\n    docking = predict_and_dock(smiles, sequence, folder, force_rebuild=no_cache)\\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"V:\\\\Perciver cpi\\\\CPI-main\\\\CPI-main\\\\perceiver-cpi-main\\\\docking/scripts\\\\cpi_sequence_docking.py\\\", line 347, in predict_and_dock\\n    record, cache_hit = _prepare_or_reuse(parent, found, sequence, force_rebuild)\\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"V:\\\\Perciver cpi\\\\CPI-main\\\\CPI-main\\\\perceiver-cpi-main\\\\docking/scripts\\\\cpi_sequence_docking.py\\\", line 322, in _prepare_or_reuse\\n    pockets, metadata = fold_and_rank(sequence, build)\\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"V:\\\\Perciver cpi\\\\CPI-main\\\\CPI-main\\\\perceiver-cpi-main\\\\docking/scripts\\\\cpi_sequence_docking.py\\\", line 156, in fold_and_rank\\n    raise RuntimeError(\\\"The local CUDA folding environment is missing. Check CPI_STRUCTURE_PYTHON or restore the cpi-fold-gpu environment.\\\")\\nRuntimeError: The local CUDA folding environment is missing. Check CPI_STRUCTURE_PYTHON or restore the cpi-fold-gpu environment.\\n\",\n  \"timings\": [\n    {\n      \"stage\": \"input_validation\",\n      \"seconds\": 0.008,\n      \"failed\": false\n    },\n    {\n      \"stage\": \"structure_lookup\",\n      \"seconds\": 0.035,\n      \"failed\": false\n    }\n  ]\n}"
+  },
+  "invalid": {
+    "score": "'not-a-smiles' is not a valid SMILES string. Example: CC(=O)Oc1ccccc1C(=O)O (aspirin).",
+    "pose": "3D pose unavailable · The compound text is not valid SMILES. Check brackets and atom names."
+  },
+  "passed": true
+}
